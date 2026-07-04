@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Billing - Menu</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Restaurant Menu</h1>
+            <nav>
+                <button onclick="showMainMenu()" class="nav-btn">Main Menu</button>
+                <button onclick="showMonthlyReport()" class="nav-btn">Monthly Report</button>
+                <a href="admin.html" class="nav-btn">Admin Panel</a>
+            </nav>
+        </header>
+
+        <main>
+            <div class="menu-section">
+                <h2>Menu Items</h2>
+                <div id="menuItems" class="menu-grid">
+                    <!-- Menu items will be dynamically loaded here -->
+                </div>
+            </div>
+
+            <div class="cart-section">
+                <div class="cart-header">
+                    <h2>Cart</h2>
+                    <button onclick="clearCart()" class="btn-clear">Clear Cart</button>
+                </div>
+                <div id="cartItems" class="cart-items">
+                    <p class="empty-cart">Your cart is empty</p>
+                </div>
+                <div class="cart-footer">
+                    <div class="bill-summary">
+                        <div class="bill-row total">
+                            <span>Total:</span>
+                            <span id="total">₹0.00</span>
+                        </div>
+                    </div>
+                    <div class="cart-actions">
+                        <button onclick="showPaymentModal()" class="btn-pay">Pay Now</button>
+                        <button onclick="printBill()" class="btn-print">Print Bill</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Payment Modal -->
+    <div id="paymentModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closePaymentModal()">&times;</span>
+            <h2>Payment</h2>
+            <div class="payment-info">
+                <p><strong>Total Amount: ₹<span id="paymentAmount">0.00</span></strong></p>
+                <p>Scan QR code to pay via UPI</p>
+                <div id="qrcode" class="qrcode-container"></div>
+                <p class="upi-info">UPI ID: restaurant@paytm</p>
+                <button onclick="completePayment()" class="btn-complete">Payment Complete</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Monthly Report Modal -->
+    <div id="reportModal" class="modal">
+        <div class="modal-content report-content">
+            <span class="close" onclick="closeReportModal()">&times;</span>
+            <h2>Monthly Sales Report</h2>
+            <div id="reportContent" class="report-content-body">
+                <!-- Report content will be loaded here -->
+            </div>
+            <button onclick="printReport()" class="btn-print">Print Report</button>
+        </div>
+    </div>
+
+    <script src="report.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,654 @@
+[
+  {
+    "name": "Push-ups",
+    "targetMuscle": "Chest",
+    "secondaryMuscles": ["Triceps", "Shoulders", "Core"],
+    "difficulty": "Beginner",
+    "instructions": [
+      "Start in plank position with hands slightly wider than shoulders",
+      "Lower your body until chest nearly touches the floor",
+      "Push back up to starting position",
+      "Keep core tight and body straight throughout"
+    ],
+    "equipment": "None",
+    "defaultSets": 3,
+    "defaultReps": 12,
+    "restSeconds": 60,
+    "safetyTips": [
+      "Keep your back straight",
+      "Don't let your hips sag",
+      "Breathe out on the way up"
+    ]
+  },
+  {
+    "name": "Pull-ups",
+    "targetMuscle": "Back",
+    "secondaryMuscles": ["Biceps", "Shoulders"],
+    "difficulty": "Intermediate",
+    "instructions": [
+      "Hang from a pull-up bar with palms facing away",
+      "Pull your body up until chin is above the bar",
+      "Lower yourself slowly to starting position",
+      "Keep core engaged throughout"
+    ],
+    "equipment": "None",
+    "defaultSets": 3,
+    "defaultReps": 8,
+    "restSeconds": 90,
+    "safetyTips": [
+      "Use full range of motion",
+      "Avoid swinging or kipping",
+      "If too difficult, use resistance bands for assistance"
+    ]
+  },
+  {
+    "name": "Squats",
+    "targetMuscle": "Legs",
+    "secondaryMuscles": ["Glutes", "Core"],
+    "difficulty": "Beginner",
+    "instructions": [
+      "Stand with feet shoulder-width apart",
+      "Lower your body as if sitting in a chair",
+      "Go down until thighs are parallel to floor",
+      "Push through heels to return to start"
+    ],
+    "equipment": "None",
+    "defaultSets": 3,
+    "defaultReps": 15,
+    "restSeconds": 60,
+    "safetyTips": [
+      "Keep knees aligned with toes",
+      "Don't let knees cave inward",
+      "Keep chest up and back straight"
+    ]
+  },
+  {
+    "name": "Lunges",
+    "targetMuscle": "Legs",
+    "secondaryMuscles": ["Glutes", "Core"],
+    "difficulty": "Beginner",
+    "instructions": [
+      "Step forward with one leg",
+      "Lower your body until both knees are at 90 degrees",
+      "Push back to starting position",
+      "Repeat with other leg"
+    ],
+    "equipment": "None",
+    "defaultSets": 3,
+    "defaultReps": 12,
+    "restSeconds": 60,
+    "safetyTips": [
+      "Keep front knee behind toes",
+      "Maintain upright torso",
+      "Don't let back knee touch ground"
+    ]
+  },
+  {
+    "name": "Plank",
+    "targetMuscle": "Core",
+    "secondaryMuscles": ["Shoulders", "Back"],
+    "difficulty": "Beginner",
+    "instructions": [
+      "Start in push-up position",
+      "Hold position with straight body",
+      "Keep core tight and breathe normally",
+      "Hold for 30-60 seconds"
+    ],
+    "equipment": "None",
+    "defaultSets": 3,
+    "defaultReps": 1,
+    "restSeconds": 60,
+    "safetyTips": [
+      "Don't let hips sag or rise",
+      "Keep head in neutral position",
+      "Focus on breathing"
+    ]
+  },
+  {
+    "name": "Dumbbell Bench Press",
+    "targetMuscle": "Chest",
+    "secondaryMuscles": ["Triceps", "Shoulders"],
+    "difficulty": "Intermediate",
+    "instructions": [
+      "Lie on bench holding dumbbells at chest level",
+      "Press dumbbells up until arms are extended",
+      "Lower slowly back to chest",
+      "Keep feet flat on floor"
+    ],
+    "equipment": "Dumbbells",
+    "defaultSets": 4,
+    "defaultReps": 10,
+    "restSeconds": 90,
+    "safetyTips": [
+      "Start with lighter weight",
+      "Don't arch back excessively",
+      "Control the weight on the way down"
+    ]
+  },
+  {
+    "name": "Dumbbell Rows",
+    "targetMuscle": "Back",
+    "secondaryMuscles": ["Biceps", "Shoulders"],
+    "difficulty": "Intermediate",
+    "instructions": [
+      "Bend over holding dumbbells",
+      "Pull dumbbells to lower chest/upper abdomen",
+      "Squeeze shoulder blades together",
+      "Lower slowly to starting position"
+    ],
+    "equipment": "Dumbbells",
+    "defaultSets": 4,
+    "defaultReps": 10,
+    "restSeconds": 90,
+    "safetyTips": [
+      "Keep back straight",
+      "Don't use momentum",
+      "Focus on pulling with back muscles"
+    ]
+  },
+  {
+    "name": "Dumbbell Shoulder Press",
+    "targetMuscle": "Shoulders",
+    "secondaryMuscles": ["Triceps", "Core"],
+    "difficulty": "Intermediate",
+    "instructions": [
+      "Stand holding dumbbells at shoulder height",
+      "Press dumbbells overhead until arms are extended",
+      "Lower slowly back to shoulders",
+      "Keep core tight"
+    ],
+    "equipment": "Dumbbells",
+    "defaultSets": 3,
+    "defaultReps": 10,
+    "restSeconds": 90,
+    "safetyTips": [
+      "Don't arch back excessively",
+      "Keep core engaged",
+      "Control the weight"
+    ]
+  },
+  {
+    "name": "Dumbbell Bicep Curls",
+    "targetMuscle": "Biceps",
+    "secondaryMuscles": [],
+    "difficulty": "Beginner",
+    "instructions": [
+      "Stand holding dumbbells at sides",
+      "Curl weights up to shoulders",
+      "Squeeze biceps at top",
+      "Lower slowly to starting position"
+    ],
+    "equipment": "Dumbbells",
+    "defaultSets": 3,
+    "defaultReps": 12,
+    "restSeconds": 60,
+    "safetyTips": [
+      "Don't swing the weights",
+      "Keep elbows stationary",
+      "Full range of motion"
+    ]
+  },
+  {
+    "name": "Dumbbell Tricep Extensions",
+    "targetMuscle": "Triceps",
+    "secondaryMuscles": [],
+    "difficulty": "Intermediate",
+    "instructions": [
+      "Hold dumbbell overhead with both hands",
+      "Lower behind head by bending elbows",
+      "Extend arms back to overhead position",
+      "Keep elbows pointing forward"
+    ],
+    "equipment": "Dumbbells",
+    "defaultSets": 3,
+    "defaultReps": 12,
+    "restSeconds": 60,
+    "safetyTips": [
+      "Start with lighter weight",
+      "Keep elbows close to head",
+      "Control the movement"
+    ]
+  },
+  {
+    "name": "Dumbbell Squats",
+    "targetMuscle": "Legs",
+    "secondaryMuscles": ["Glutes", "Core"],
+    "difficulty": "Beginner",
+    "instructions": [
+      "Hold dumbbells at sides",
+      "Perform squat as normal",
+      "Keep chest up and back straight",
+      "Push through heels"
+    ],
+    "equipment": "Dumbbells",
+    "defaultSets": 4,
+    "defaultReps": 12,
+    "restSeconds": 90,
+    "safetyTips": [
+      "Start with lighter weight",
+      "Keep knees aligned with toes",
+      "Don't let knees cave inward"
+    ]
+  },
+  {
+    "name": "Dumbbell Deadlifts",
+    "targetMuscle": "Back",
+    "secondaryMuscles": ["Legs", "Glutes", "Core"],
+    "difficulty": "Intermediate",
+    "instructions": [
+      "Stand holding dumbbells in front of thighs",
+      "Hinge at hips and lower dumbbells",
+      "Keep back straight and core tight",
+      "Return to standing position"
+    ],
+    "equipment": "Dumbbells",
+    "defaultSets": 4,
+    "defaultReps": 10,
+    "restSeconds": 90,
+    "safetyTips": [
+      "Never round your back",
+      "Keep dumbbells close to body",
+      "Focus on hip hinge movement"
+    ]
+  },
+  {
+    "name": "Barbell Bench Press",
+    "targetMuscle": "Chest",
+    "secondaryMuscles": ["Triceps", "Shoulders"],
+    "difficulty": "Advanced",
+    "instructions": [
+      "Lie on bench with barbell at chest level",
+      "Press barbell up until arms are extended",
+      "Lower slowly back to chest",
+      "Keep feet flat and core tight"
+    ],
+    "equipment": "Barbell",
+    "defaultSets": 4,
+    "defaultReps": 8,
+    "restSeconds": 120,
+    "safetyTips": [
+      "Use a spotter for heavy weights",
+      "Don't bounce bar off chest",
+      "Control the weight throughout"
+    ]
+  },
+  {
+    "name": "Barbell Squats",
+    "targetMuscle": "Legs",
+    "secondaryMuscles": ["Glutes", "Core"],
+    "difficulty": "Advanced",
+    "instructions": [
+      "Rest barbell on upper back",
+      "Lower into squat position",
+      "Go down until thighs are parallel",
+      "Drive up through heels"
+    ],
+    "equipment": "Barbell",
+    "defaultSets": 4,
+    "defaultReps": 8,
+    "restSeconds": 120,
+    "safetyTips": [
+      "Use squat rack for safety",
+      "Keep core tight",
+      "Don't let knees cave inward"
+    ]
+  },
+  {
+    "name": "Barbell Deadlifts",
+    "targetMuscle": "Back",
+    "secondaryMuscles": ["Legs", "Glutes", "Core"],
+    "difficulty": "Advanced",
+    "instructions": [
+      "Stand with feet hip-width apart",
+      "Bend down and grip barbell",
+      "Lift by driving hips forward",
+      "Stand tall, then lower with control"
+    ],
+    "equipment": "Barbell",
+    "defaultSets": 4,
+    "defaultReps": 6,
+    "restSeconds": 180,
+    "safetyTips": [
+      "Never round your back",
+      "Keep bar close to body",
+      "Use proper form over heavy weight"
+    ]
+  },
+  {
+    "name": "Resistance Band Rows",
+    "targetMuscle": "Back",
+    "secondaryMuscles": ["Biceps"],
+    "difficulty": "Beginner",
+    "instructions": [
+      "Anchor band at chest height",
+      "Pull band toward chest",
+      "Squeeze shoulder blades",
+      "Return slowly"
+    ],
+    "equipment": "Resistance Bands",
+    "defaultSets": 3,
+    "defaultReps": 15,
+    "restSeconds": 60,
+    "safetyTips": [
+      "Check band for damage",
+      "Control the resistance",
+      "Full range of motion"
+    ]
+  },
+  {
+    "name": "Resistance Band Chest Press",
+    "targetMuscle": "Chest",
+    "secondaryMuscles": ["Triceps", "Shoulders"],
+    "difficulty": "Beginner",
+    "instructions": [
+      "Anchor band behind you",
+      "Hold handles at chest level",
+      "Press forward until arms extended",
+      "Return slowly"
+    ],
+    "equipment": "Resistance Bands",
+    "defaultSets": 3,
+    "defaultReps": 15,
+    "restSeconds": 60,
+    "safetyTips": [
+      "Secure anchor point",
+      "Control the resistance",
+      "Keep core engaged"
+    ]
+  },
+  {
+    "name": "Resistance Band Squats",
+    "targetMuscle": "Legs",
+    "secondaryMuscles": ["Glutes"],
+    "difficulty": "Beginner",
+    "instructions": [
+      "Stand on band with feet shoulder-width",
+      "Hold handles at shoulders",
+      "Perform squat as normal",
+      "Band adds resistance"
+    ],
+    "equipment": "Resistance Bands",
+    "defaultSets": 3,
+    "defaultReps": 15,
+    "restSeconds": 60,
+    "safetyTips": [
+      "Check band placement",
+      "Keep form priority",
+      "Control the movement"
+    ]
+  },
+  {
+    "name": "Burpees",
+    "targetMuscle": "Full Body",
+    "secondaryMuscles": ["Core", "Legs", "Chest"],
+    "difficulty": "Intermediate",
+    "instructions": [
+      "Start standing",
+      "Drop into squat and place hands on floor",
+      "Jump feet back to plank",
+      "Do a push-up, jump feet forward, jump up"
+    ],
+    "equipment": "None",
+    "defaultSets": 3,
+    "defaultReps": 10,
+    "restSeconds": 90,
+    "safetyTips": [
+      "Modify if needed (step back instead of jump)",
+      "Keep core tight",
+      "Land softly"
+    ]
+  },
+  {
+    "name": "Mountain Climbers",
+    "targetMuscle": "Core",
+    "secondaryMuscles": ["Shoulders", "Legs"],
+    "difficulty": "Beginner",
+    "instructions": [
+      "Start in plank position",
+      "Alternate bringing knees to chest",
+      "Keep core tight and body straight",
+      "Move at steady pace"
+    ],
+    "equipment": "None",
+    "defaultSets": 3,
+    "defaultReps": 20,
+    "restSeconds": 60,
+    "safetyTips": [
+      "Keep hips level",
+      "Don't let form break down",
+      "Focus on core engagement"
+    ]
+  },
+  {
+    "name": "Jumping Jacks",
+    "targetMuscle": "Full Body",
+    "secondaryMuscles": [],
+    "difficulty": "Beginner",
+    "instructions": [
+      "Stand with feet together",
+      "Jump while spreading legs and raising arms",
+      "Jump back to starting position",
+      "Repeat at steady pace"
+    ],
+    "equipment": "None",
+    "defaultSets": 3,
+    "defaultReps": 30,
+    "restSeconds": 60,
+    "safetyTips": [
+      "Land softly on balls of feet",
+      "Keep knees slightly bent",
+      "Modify if needed (step instead of jump)"
+    ]
+  },
+  {
+    "name": "Leg Raises",
+    "targetMuscle": "Core",
+    "secondaryMuscles": ["Hip Flexors"],
+    "difficulty": "Beginner",
+    "instructions": [
+      "Lie on back with hands under glutes",
+      "Raise legs until perpendicular to floor",
+      "Lower slowly without touching ground",
+      "Keep lower back pressed to floor"
+    ],
+    "equipment": "None",
+    "defaultSets": 3,
+    "defaultReps": 15,
+    "restSeconds": 60,
+    "safetyTips": [
+      "Don't arch back",
+      "Control the movement",
+      "Lower slowly"
+    ]
+  },
+  {
+    "name": "Russian Twists",
+    "targetMuscle": "Core",
+    "secondaryMuscles": ["Obliques"],
+    "difficulty": "Beginner",
+    "instructions": [
+      "Sit with knees bent, lean back slightly",
+      "Rotate torso side to side",
+      "Keep core engaged",
+      "Touch floor on each side"
+    ],
+    "equipment": "None",
+    "defaultSets": 3,
+    "defaultReps": 20,
+    "restSeconds": 60,
+    "safetyTips": [
+      "Keep back straight",
+      "Don't lean back too far",
+      "Control the rotation"
+    ]
+  },
+  {
+    "name": "Dips",
+    "targetMuscle": "Triceps",
+    "secondaryMuscles": ["Shoulders", "Chest"],
+    "difficulty": "Intermediate",
+    "instructions": [
+      "Sit on edge of bench or chair",
+      "Lower body by bending arms",
+      "Push back up to starting position",
+      "Keep elbows close to body"
+    ],
+    "equipment": "None",
+    "defaultSets": 3,
+    "defaultReps": 10,
+    "restSeconds": 90,
+    "safetyTips": [
+      "Don't go too low",
+      "Keep shoulders stable",
+      "Use assistance if needed"
+    ]
+  },
+  {
+    "name": "Wall Sits",
+    "targetMuscle": "Legs",
+    "secondaryMuscles": ["Core"],
+    "difficulty": "Beginner",
+    "instructions": [
+      "Lean against wall",
+      "Slide down until knees at 90 degrees",
+      "Hold position",
+      "Keep back flat against wall"
+    ],
+    "equipment": "None",
+    "defaultSets": 3,
+    "defaultReps": 1,
+    "restSeconds": 60,
+    "safetyTips": [
+      "Don't let knees go past toes",
+      "Keep core engaged",
+      "Breathe normally"
+    ]
+  },
+  {
+    "name": "Calf Raises",
+    "targetMuscle": "Calves",
+    "secondaryMuscles": [],
+    "difficulty": "Beginner",
+    "instructions": [
+      "Stand with feet hip-width apart",
+      "Rise up onto toes",
+      "Hold for a moment",
+      "Lower slowly"
+    ],
+    "equipment": "None",
+    "defaultSets": 3,
+    "defaultReps": 20,
+    "restSeconds": 45,
+    "safetyTips": [
+      "Full range of motion",
+      "Control the movement",
+      "Can hold weight for progression"
+    ]
+  },
+  {
+    "name": "Glute Bridges",
+    "targetMuscle": "Glutes",
+    "secondaryMuscles": ["Core", "Hamstrings"],
+    "difficulty": "Beginner",
+    "instructions": [
+      "Lie on back with knees bent",
+      "Lift hips off ground",
+      "Squeeze glutes at top",
+      "Lower slowly"
+    ],
+    "equipment": "None",
+    "defaultSets": 3,
+    "defaultReps": 15,
+    "restSeconds": 60,
+    "safetyTips": [
+      "Don't arch back excessively",
+      "Focus on glute activation",
+      "Control the movement"
+    ]
+  },
+  {
+    "name": "Dumbbell Lateral Raises",
+    "targetMuscle": "Shoulders",
+    "secondaryMuscles": [],
+    "difficulty": "Beginner",
+    "instructions": [
+      "Stand holding dumbbells at sides",
+      "Raise arms out to sides until parallel",
+      "Lower slowly",
+      "Keep slight bend in elbows"
+    ],
+    "equipment": "Dumbbells",
+    "defaultSets": 3,
+    "defaultReps": 12,
+    "restSeconds": 60,
+    "safetyTips": [
+      "Don't swing the weights",
+      "Control the movement",
+      "Slight forward lean is okay"
+    ]
+  },
+  {
+    "name": "Dumbbell Flyes",
+    "targetMuscle": "Chest",
+    "secondaryMuscles": ["Shoulders"],
+    "difficulty": "Intermediate",
+    "instructions": [
+      "Lie on bench holding dumbbells above chest",
+      "Lower dumbbells in arc motion",
+      "Feel stretch in chest",
+      "Bring back together above chest"
+    ],
+    "equipment": "Dumbbells",
+    "defaultSets": 3,
+    "defaultReps": 12,
+    "restSeconds": 90,
+    "safetyTips": [
+      "Don't go too low",
+      "Control the movement",
+      "Keep slight bend in elbows"
+    ]
+  },
+  {
+    "name": "Barbell Rows",
+    "targetMuscle": "Back",
+    "secondaryMuscles": ["Biceps", "Shoulders"],
+    "difficulty": "Advanced",
+    "instructions": [
+      "Bend over holding barbell",
+      "Pull barbell to lower chest",
+      "Squeeze shoulder blades",
+      "Lower slowly"
+    ],
+    "equipment": "Barbell",
+    "defaultSets": 4,
+    "defaultReps": 8,
+    "restSeconds": 120,
+    "safetyTips": [
+      "Keep back straight",
+      "Don't use momentum",
+      "Focus on back muscles"
+    ]
+  },
+  {
+    "name": "Overhead Press",
+    "targetMuscle": "Shoulders",
+    "secondaryMuscles": ["Triceps", "Core"],
+    "difficulty": "Advanced",
+    "instructions": [
+      "Stand holding barbell at shoulder height",
+      "Press overhead until arms extended",
+      "Lower slowly",
+      "Keep core tight"
+    ],
+    "equipment": "Barbell",
+    "defaultSets": 4,
+    "defaultReps": 8,
+    "restSeconds": 120,
+    "safetyTips": [
+      "Don't arch back excessively",
+      "Keep core engaged",
+      "Control the weight"
+    ]
+  }
+]
+

@@ -1,0 +1,44 @@
+name: workout_trainer
+description: A free personal workout trainer app - completely offline
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Database
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # Charts
+  fl_chart: ^0.65.0
+  
+  # JSON
+  json_annotation: ^4.8.1
+  
+  # UI
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  build_runner: ^2.4.7
+  json_serializable: ^6.7.1
+  hive_generator: ^2.0.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/exercises.json
+
